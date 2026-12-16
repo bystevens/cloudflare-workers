@@ -1,0 +1,10 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	// Top-level configuration
+	"name": "cloudflare-workers",
+	"main": "index.js",
+	"upload_source_maps": false,
+	// Set this to today's date
+	"compatibility_date": "2026-12-16",
+	"workers_dev": false
+}
